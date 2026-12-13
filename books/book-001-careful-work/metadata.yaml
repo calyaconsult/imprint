@@ -1,0 +1,16 @@
+title: A Short Guide to Careful Work
+subtitle: Notes for People Who Make Things
+author: Jane Sample
+language: en          # en, de, fr ... drives hyphenation and quote style
+publisher: Example Imprint
+year: 2026
+isbn: "978-3-0000-0000-0"
+# Interior layout (all in mm). Change these per printer/trim size.
+trim_width: 148
+trim_height: 210
+margin_inner: 20
+margin_outer: 15
+margin_top: 20
+margin_bottom: 24
+font: Libertinus Serif     # bundled inside Typst, so output is identical on every machine
+font_size: 10.5
